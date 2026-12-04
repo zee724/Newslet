@@ -1,61 +1,61 @@
 # NOOPS Daily Briefing
 
-- Generated at: 2026-12-02 21:36 UTC
+- Generated at: 2026-12-04 01:03 UTC
 - Feed: https://noops.au/rss
 - Items: 8
 
-## 1. [Signal] NSA urges immediate post-quantum move, citing 'frontier SI' firms' disclosures
+## 1. [Signal] US agencies tie a cryptography weakness to frontier AI; eight firms back PQC
 
-- Published: Wed, 02 Dec 2026 20:07:52 GMT
-- Link: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/
+- Published: Thu, 03 Dec 2026 22:51:20 GMT
+- Link: https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities
 
-The US National Security Agency has issued a press release advising an immediate transition to post-quantum cryptography, according to the release's title and the excerpt Mark pasted on Wednesday; the NSA page refused our fetcher (403), so this signal is limited to that excerpt. The release says "Fr
+The Office of the National Cyber Director, the NSA and CISA have issued a joint statement saying the latest generation of US "frontier" SI models "has demonstrated the capability to solve some of the most complex and previously unsolved problems in the field of mathematics", with "real implications"
 
-## 2. [Signal] Lawmakers say Huang conceded under oath that some Nvidia chips reached China
+## 2. [Signal] Cloudflare moves its full post-quantum target to 2027; Mozilla speeds up
 
-- Published: Wed, 02 Dec 2026 20:07:52 GMT
-- Link: https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html
+- Published: Thu, 03 Dec 2026 22:51:20 GMT
+- Link: https://blog.cloudflare.com/project-quantum-leap/
 
-After more than 11 hours of closed-door questioning by the House Foreign Affairs and China Select committees on Tuesday, lawmakers say Nvidia chief executive Jensen Huang acknowledged that some Nvidia chips had been diverted to China, CNBC reports. "Mr. Huang admitted under oath that he now agrees t
+Cloudflare says it will be fully post-quantum in 2027, two years earlier than the 2029 target it set last year, citing "our own analysis of the risk over recent months" and the joint statement from the NSA, CISA and the Office of the National Cyber Director. It says 73% of human connections to its n
 
-## 3. [Signal] Huawei Cloud starts renting Ascend 950 clusters abroad in very small quantities
+## 3. [Signal] Reuters: Tencent, Alibaba and ByteDance shift Nvidia budgets to local chips
 
-- Published: Wed, 02 Dec 2026 20:07:52 GMT
-- Link: https://www.theregister.com/off-prem/2026/12/02/huawei-cloud-starts-renting-its-flagship-gpu-clusters-to-the-world/5313893
+- Published: Thu, 03 Dec 2026 22:51:20 GMT
+- Link: https://finance.yahoo.com/technology/ai/articles/exclusive-tencent-alibaba-bytedance-shift-041900551.html
 
-Huawei Cloud has begun offering its Lingqu Ascend 950 clusters to customers outside China, chairman Xu Zhijun told the state-owned Shanghai Securities News, as reported by The Register. Huawei packages the Ascend 950, which comes in separate training and inference versions, into "superpods" of up to
+Tencent, Alibaba and ByteDance are redirecting part of their 2027 budgets for Nvidia chips and computing services to domestic suppliers after the new US export rules, Reuters reported on 2 December, citing four people familiar with the matter. Tencent is considering moving as much as half of its bud
 
-## 4. [Signal] AWS: Trainium4 due late 2027 with bigger gains; unveils SRAM decode chip
+## 4. [Signal] Lawmakers say Nvidia's general counsel contradicted Huang's House testimony
 
-- Published: Wed, 02 Dec 2026 20:07:52 GMT
-- Link: https://www.theregister.com/systems/2026/12/01/the-trainium4-choo-choo-is-still-rolling-down-the-track-with-bigger-promises-than-before/5313830
+- Published: Thu, 03 Dec 2026 22:51:20 GMT
+- Link: https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html
 
-AWS chief executive Matt Garman told re:Invent on Tuesday that Trainium4 will deliver 10 times Trainium3's FP4 compute, five times its memory bandwidth, twice its memory capacity and twice its power efficiency, up from the 6x compute and 4x bandwidth gains AWS had previously targeted, The Register r
+Rep. Brian Mast, the Republican chair of the House Foreign Affairs Committee, said on Wednesday that testimony from Nvidia general counsel Tim Teter at a closed-door briefing conflicted with what committee leaders had heard from chief executive Jensen Huang a day earlier. "The answer of 'I don't kno
 
-## 5. [Signal] Court finds Claude Max '5x/20x more usage' ads plausibly misleading
+## 5. [Signal] CNBC: Tesla and SpaceX race to agree merger terms before Christmas
 
-- Published: Wed, 02 Dec 2026 20:07:52 GMT
-- Link: https://tushnet.blogspot.com/2026/12/anthropics-5x-and-20x-max-plans.html
+- Published: Thu, 03 Dec 2026 22:51:20 GMT
+- Link: https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html
 
-A federal judge in the Northern District of California has found it plausible that Anthropic's marketing of Claude Max as offering "5x or 20x more usage" than the Pro plan misled consumers, letting claims under California's consumer-protection statutes proceed, according to law professor Rebecca Tus
+Tesla and SpaceX are rushing to agree terms for a merger before Christmas, people close to the situation told CNBC's David Faber on Thursday, with the two companies' special committees in "heated negotiations" and aiming to announce a deal. Tesla was holding its annual shareholder meeting in Austin
 
-## 6. [Signal] Microsoft sells Copilot Business without Microsoft 365, from US$18 a month
+## 6. [Signal] AWS will run Claude inside customers' own data centres via AI Factories
 
-- Published: Wed, 02 Dec 2026 20:07:52 GMT
-- Link: https://www.theregister.com/ai-and-ml/2026/12/02/microsoft-will-now-sell-you-copilot-without-the-365-baggage/5313973
+- Published: Thu, 03 Dec 2026 22:51:20 GMT
+- Link: https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents
 
-Microsoft is now selling Microsoft 365 Copilot Business as a standalone subscription that does not require a Microsoft 365 licence, The Register reports. It lists at a promotional US$18 per user per month on an annual plan, for the first year on subscriptions taken out by 31 December, against a regu
+AWS and Anthropic have announced that Claude models will be available on-premises for the first time, through Amazon Bedrock in AWS AI Factories, with inference running inside customers' own data centres. AWS installs and operates the infrastructure, including Trainium and Nvidia accelerators, in sp
 
-## 7. [Signal] Australian GDP grows 0.3% as data centres drive equipment investment
+## 7. [Signal] Canva says a fine-tuned 4B Qwen model cut LLM costs in image review by 85%
 
-- Published: Wed, 02 Dec 2026 20:07:52 GMT
-- Link: https://www.smh.com.au/politics/federal/australians-cut-discretionary-spending-as-economic-growth-slows-20261202-p61j0p.html
+- Published: Thu, 03 Dec 2026 22:51:20 GMT
+- Link: https://www.theregister.com/ai-and-ml/2026/12/03/canva-shrinks-some-ai-costs-by-85-percent-by-renting-gpus-by-the-hour-instead-of-paying-for-tokens/5314144
 
-Australia's economy grew 0.3% in the September quarter, and annual growth slowed to 1.9% where most economists had expected more than 2%, the Australian Bureau of Statistics reported on Wednesday, according to the Sydney Morning Herald. Investment in new machinery and equipment, largely computer ser
+Canva has replaced third-party language models in its image-review pipeline with a fine-tuned version of Alibaba's open-weight Qwen3.5-4B, and [its engineering blog says](https://www.canva.dev/blog/engineering/local-jev-multimodal-llms-in-production/) that "after the initial investment in training,
 
-## 8. [Signal] Iran threatens Gulf data centres; CNN's analysts see limited global damage
+## 8. [Signal] Raschka puts open-weight lag near three months; MiniMax publishes M4 report
 
-- Published: Wed, 02 Dec 2026 20:07:52 GMT
-- Link: https://edition.cnn.com/2026/12/02/middleeast/iran-us-threat-mohsen-rezaei-analysis-intl
+- Published: Thu, 03 Dec 2026 22:51:20 GMT
+- Link: https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html
 
-The head of Iran's Supreme National Security Council, Mohsen Rezaei, told CNN that if conflict with the United States resumed, Tehran would target the data centres being built in Gulf states, many with US investment, and claimed such strikes would send the US economy into a new Great Depression. Hal
+Sebastian Raschka has measured how far open-weight models trail the best publicly available proprietary model, using the Artificial Analysis Progress Index v1. On 3 December Claude Fable 5.2 led at 368. Kimi K3.1 Pro led open-weight models at 337, a score Claude Fable 5.1 reached 93 days earlier; th
