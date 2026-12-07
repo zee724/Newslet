@@ -1,61 +1,61 @@
 # NOOPS Daily Briefing
 
-- Generated at: 2026-12-06 07:29 UTC
+- Generated at: 2026-12-07 08:06 UTC
 - Feed: https://noops.au/rss
 - Items: 8
 
-## 1. [Signal] US agencies tie a cryptography weakness to frontier AI; eight firms back PQC
+## 1. [Signal] Study of ~1m LinkedIn posts finds AI-assisted posts draw more engagement
 
-- Published: Thu, 03 Dec 2026 22:51:20 GMT
-- Link: https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities
+- Published: Sun, 06 Dec 2026 19:12:13 GMT
+- Link: https://arxiv.org/abs/2611.35492
 
-The Office of the National Cyber Director, the NSA and CISA have issued a joint statement saying the latest generation of US "frontier" SI models "has demonstrated the capability to solve some of the most complex and previously unsolved problems in the field of mathematics", with "real implications"
+A preprint posted to arXiv on 26 November, [a study of AI writing on LinkedIn](https://arxiv.org/abs/2611.35492), scored 995,629 public LinkedIn posts by 420,288 authors with an open-weight model that estimates how far a text was generated or edited by AI. Comparing each author against themselves, t
 
-## 2. [Signal] Cloudflare moves its full post-quantum target to 2027; Mozilla speeds up
+## 2. [Signal] WSJ: OpenAI's run-rate near US$50bn, almost 20% under its internal Q4 target
 
-- Published: Thu, 03 Dec 2026 22:51:20 GMT
-- Link: https://blog.cloudflare.com/project-quantum-leap/
+- Published: Sun, 06 Dec 2026 19:12:13 GMT
+- Link: https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html
 
-Cloudflare says it will be fully post-quantum in 2027, two years earlier than the 2029 target it set last year, citing "our own analysis of the risk over recent months" and the joint statement from the NSA, CISA and the Office of the National Cyber Director. It says 73% of human connections to its n
+OpenAI ended November with about US$50 billion in annualised revenue, roughly where it stood at the end of September and almost 20% below its internal fourth-quarter target, the Wall Street Journal reported, citing people familiar with the matter. [CNBC's account of the report](https://www.cnbc.com/
 
-## 3. [Signal] Reuters: Tencent, Alibaba and ByteDance shift Nvidia budgets to local chips
+## 3. [Signal] CNBC: Kalshi odds of Huang leaving Nvidia rose to about one in three on 4 Dec
 
-- Published: Thu, 03 Dec 2026 22:51:20 GMT
-- Link: https://finance.yahoo.com/technology/ai/articles/exclusive-tencent-alibaba-bytedance-shift-041900551.html
+- Published: Sun, 06 Dec 2026 19:12:13 GMT
+- Link: https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html
 
-Tencent, Alibaba and ByteDance are redirecting part of their 2027 budgets for Nvidia chips and computing services to domestic suppliers after the new US export rules, Reuters reported on 2 December, citing four people familiar with the matter. Tencent is considering moving as much as half of its bud
+Traders on Kalshi now put the probability that Jensen Huang is out as Nvidia's chief executive by March at about one in three, up from around 20% before his Senate Banking Committee hearing on Thursday, [CNBC reported](https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after
 
-## 4. [Signal] Lawmakers say Nvidia's general counsel contradicted Huang's House testimony
+## 4. [Signal] CNBC: Nvidia A800s trained the AI of a Chinese satellite later sold to Iran
 
-- Published: Thu, 03 Dec 2026 22:51:20 GMT
-- Link: https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html
+- Published: Sun, 06 Dec 2026 19:12:13 GMT
+- Link: https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html
 
-Rep. Brian Mast, the Republican chair of the House Foreign Affairs Committee, said on Wednesday that testimony from Nvidia general counsel Tim Teter at a closed-door briefing conflicted with what committee leaders had heard from chief executive Jensen Huang a day earlier. "The answer of 'I don't kno
+Nvidia A800 chips were used to train the image-recognition model behind a Chinese satellite that Iran's Revolutionary Guard later bought and used to monitor US bases around strikes, according to [documents reviewed by CNBC](https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html) and
 
-## 5. [Signal] CNBC: Tesla and SpaceX race to agree merger terms before Christmas
+## 5. [Signal] Qwen4-35B-A3B scores 25 on Artificial Analysis and runs on a 24GB card
 
-- Published: Thu, 03 Dec 2026 22:51:20 GMT
-- Link: https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html
+- Published: Sun, 06 Dec 2026 19:12:13 GMT
+- Link: https://unsloth.ai/docs/models/qwen4
 
-Tesla and SpaceX are rushing to agree terms for a merger before Christmas, people close to the situation told CNBC's David Faber on Thursday, with the two companies' special committees in "heated negotiations" and aiming to announce a deal. Tesla was holding its annual shareholder meeting in Austin
+Alibaba's Qwen team has released Qwen4-35B-A3B, a mixture-of-experts model with 35 billion total and 3 billion active parameters, under Apache 2.0. [Artificial Analysis scores it 25](https://artificialanalysis.ai/models/qwen4-35b-a3b) on its Intelligence Index, against a median of 11 for open-weight
 
-## 6. [Signal] AWS will run Claude inside customers' own data centres via AI Factories
+## 6. [Signal] Axel Labs runs 748B DeepSeek-V4.1-Flash on one RTX 4090 and 468 GiB of RAM
 
-- Published: Thu, 03 Dec 2026 22:51:20 GMT
-- Link: https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents
+- Published: Sun, 06 Dec 2026 19:12:13 GMT
+- Link: https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090
 
-AWS and Anthropic have announced that Claude models will be available on-premises for the first time, through Amazon Bedrock in AWS AI Factories, with inference running inside customers' own data centres. AWS installs and operates the infrastructure, including Trainium and Nvidia accelerators, in sp
+Axel Labs, a start-up building a privately owned agent system, has [published a demonstration](https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090) of the full 748-billion-parameter DeepSeek-V4.1-Flash served at its original FP8 and MXFP4 precision from one machine with a single activ
 
-## 7. [Signal] Canva says a fine-tuned 4B Qwen model cut LLM costs in image review by 85%
+## 7. [Signal] OpenEuroLLM releases Prelude 9B with its training data, code and logs
 
-- Published: Thu, 03 Dec 2026 22:51:20 GMT
-- Link: https://www.theregister.com/ai-and-ml/2026/12/03/canva-shrinks-some-ai-costs-by-85-percent-by-renting-gpus-by-the-hour-instead-of-paying-for-tokens/5314144
+- Published: Sun, 06 Dec 2026 19:12:13 GMT
+- Link: https://openeurollm.eu/blog/prelude-announcement
 
-Canva has replaced third-party language models in its image-review pipeline with a fine-tuned version of Alibaba's open-weight Qwen3.5-4B, and [its engineering blog says](https://www.canva.dev/blog/engineering/local-jev-multimodal-llms-in-production/) that "after the initial investment in training,
+The EU-co-funded OpenEuroLLM consortium has released [Prelude 9B, its first model](https://openeurollm.eu/blog/prelude-announcement), a dense, text-only base model trained on about 10 trillion tokens across 35 languages using 1,024 GPUs on the Leonardo supercomputer at CINECA in Italy. Everything is
 
-## 8. [Signal] Raschka puts open-weight lag near three months; MiniMax publishes M4 report
+## 8. [Signal] Jamin Ball: Chinese labs now carry two-thirds of open-model tokens on OpenRouter
 
-- Published: Thu, 03 Dec 2026 22:51:20 GMT
-- Link: https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html
+- Published: Sun, 06 Dec 2026 19:12:13 GMT
+- Link: https://cloudedjudgement.substack.com/p/clouded-judgement-12426-have-us-open
 
-Sebastian Raschka has measured how far open-weight models trail the best publicly available proprietary model, using the Artificial Analysis Progress Index v1. On 3 December Claude Fable 5.2 led at 368. Kimi K3.1 Pro led open-weight models at 337, a score Claude Fable 5.1 reached 93 days earlier; th
+Chinese labs' share of open-weight model tokens routed through OpenRouter rose from 23% in January to 66% in November, while US labs fell from nearly two-thirds to under 20%, according to [Jamin Ball's Clouded Judgement](https://cloudedjudgement.substack.com/p/clouded-judgement-12426-have-us-open),
