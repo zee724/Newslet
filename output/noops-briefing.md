@@ -1,61 +1,61 @@
 # NOOPS Daily Briefing
 
-- Generated at: 2026-12-07 08:06 UTC
+- Generated at: 2026-12-08 10:54 UTC
 - Feed: https://noops.au/rss
 - Items: 8
 
-## 1. [Signal] Study of ~1m LinkedIn posts finds AI-assisted posts draw more engagement
+## 1. [Signal] Tesla and SpaceX end merger talks, citing valuation among unresolved terms
 
-- Published: Sun, 06 Dec 2026 19:12:13 GMT
-- Link: https://arxiv.org/abs/2611.35492
+- Published: Mon, 07 Dec 2026 22:21:34 GMT
+- Link: https://arstechnica.com/space/2026/12/spacex-and-tesla-abandon-merger-cant-agree-on-how-much-tesla-is-worth/
 
-A preprint posted to arXiv on 26 November, [a study of AI writing on LinkedIn](https://arxiv.org/abs/2611.35492), scored 995,629 public LinkedIn posts by 420,288 authors with an open-weight model that estimates how far a text was generated or edited by AI. Comparing each author against themselves, t
+Tesla disclosed in a regulatory filing on Monday 7 December (US time) that it and SpaceX have ended talks on combining, [Ars Technica reported](https://arstechnica.com/space/2026/12/spacex-and-tesla-abandon-merger-cant-agree-on-how-much-tesla-is-worth/). The filing says the two special committees we
 
-## 2. [Signal] WSJ: OpenAI's run-rate near US$50bn, almost 20% under its internal Q4 target
+## 2. [Signal] Reuters: NSA weighs clearances and limits on AI labs' cryptography research
 
-- Published: Sun, 06 Dec 2026 19:12:13 GMT
-- Link: https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html
+- Published: Mon, 07 Dec 2026 22:21:34 GMT
+- Link: https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/
 
-OpenAI ended November with about US$50 billion in annualised revenue, roughly where it stood at the end of September and almost 20% below its internal fourth-quarter target, the Wall Street Journal reported, citing people familiar with the matter. [CNBC's account of the report](https://www.cnbc.com/
+The US National Security Agency is weighing restrictions on AI-powered cryptography research by AI companies, [Reuters reported on 6 December](https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/), citing two people familiar with the matter who spoke an
 
-## 3. [Signal] CNBC: Kalshi odds of Huang leaving Nvidia rose to about one in three on 4 Dec
+## 3. [Signal] Gemini 4 Carbon API rates double as discounts end; Airbus stress-tests for 5x
 
-- Published: Sun, 06 Dec 2026 19:12:13 GMT
-- Link: https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html
+- Published: Mon, 07 Dec 2026 22:21:34 GMT
+- Link: https://www.theregister.com/ai-and-ml/2026/12/07/google-doubles-api-prices-for-gemini-coding-models/5315004
 
-Traders on Kalshi now put the probability that Jensen Huang is out as Nvidia's chief executive by March at about one in three, up from around 20% before his Senate Banking Committee hearing on Thursday, [CNBC reported](https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after
+Google's API pricing page now lists Standard-tier rates for Gemini 4 Carbon and Argon at US$4 per million input tokens, up from US$2, and US$20 per million output tokens, up from US$10, [The Register reported on 7 December](https://www.theregister.com/ai-and-ml/2026/12/07/google-doubles-api-prices-f
 
-## 4. [Signal] CNBC: Nvidia A800s trained the AI of a Chinese satellite later sold to Iran
+## 4. [Signal] CBS: Nvidia distributor partner VSTECS has Chinese state and military links
 
-- Published: Sun, 06 Dec 2026 19:12:13 GMT
-- Link: https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html
+- Published: Mon, 07 Dec 2026 22:21:34 GMT
+- Link: https://www.cbsnews.com/news/nvidia-core-partner-part-owned-beijing-links-chinese-military/
 
-Nvidia A800 chips were used to train the image-recognition model behind a Chinese satellite that Iran's Revolutionary Guard later bought and used to monitor US bases around strikes, according to [documents reviewed by CNBC](https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html) and
+A CBS News investigation published on 4 December reports that VSTECS, a Hong Kong-headquartered, Cayman-incorporated tech distributor and cloud company that calls itself "a core strategic partner of NVIDIA" in South-East Asia, is partly owned by a Chinese state-controlled company and has links to th
 
-## 5. [Signal] Qwen4-35B-A3B scores 25 on Artificial Analysis and runs on a 24GB card
+## 5. [Signal] AMD says China data-centre GPU sales were 'not material' as scrutiny spreads
 
-- Published: Sun, 06 Dec 2026 19:12:13 GMT
-- Link: https://unsloth.ai/docs/models/qwen4
+- Published: Mon, 07 Dec 2026 22:21:34 GMT
+- Link: https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html
 
-Alibaba's Qwen team has released Qwen4-35B-A3B, a mixture-of-experts model with 35 billion total and 3 billion active parameters, under Apache 2.0. [Artificial Analysis scores it 25](https://artificialanalysis.ai/models/qwen4-35b-a3b) on its Intelligence Index, against a median of 11 for open-weight
+AMD's sales of data-centre GPUs into China were "not material" in the previous two quarters, chief financial officer Jean Hu told a UBS investor conference, [CNBC reported on 7 December](https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html). Customers billed in China and Hong Kong a
 
-## 6. [Signal] Axel Labs runs 748B DeepSeek-V4.1-Flash on one RTX 4090 and 468 GiB of RAM
+## 6. [Signal] Nadella puts cost per outcome alongside model capability as a second frontier
 
-- Published: Sun, 06 Dec 2026 19:12:13 GMT
-- Link: https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090
+- Published: Mon, 07 Dec 2026 22:21:34 GMT
+- Link: https://x.com/satyanadella/article/2129601701812592963
 
-Axel Labs, a start-up building a privately owned agent system, has [published a demonstration](https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090) of the full 748-billion-parameter DeepSeek-V4.1-Flash served at its original FP8 and MXFP4 precision from one machine with a single activ
+Microsoft chief executive Satya Nadella has published an essay, ["The Two Frontiers of Intelligence"](https://x.com/satyanadella/article/2129601701812592963), arguing that alongside the race to build more capable, aligned models sits a second race he calls the cost-to-outcome frontier: delivering ve
 
-## 7. [Signal] OpenEuroLLM releases Prelude 9B with its training data, code and logs
+## 7. [Signal] Tunguz: agent token use squeezes AI margins, citing Harvey's reported -50%
 
-- Published: Sun, 06 Dec 2026 19:12:13 GMT
-- Link: https://openeurollm.eu/blog/prelude-announcement
+- Published: Mon, 07 Dec 2026 22:21:34 GMT
+- Link: https://tomtunguz.com/how-prices-change-with-user-sophistication-in-ai/
 
-The EU-co-funded OpenEuroLLM consortium has released [Prelude 9B, its first model](https://openeurollm.eu/blog/prelude-announcement), a dense, text-only base model trained on about 10 trillion tokens across 35 languages using 1,024 GPUs on the Leonardo supercomputer at CINECA in Italy. Everything is
+Tom Tunguz of Theory Ventures argues that [AI software now runs in two phases](https://tomtunguz.com/how-prices-change-with-user-sophistication-in-ai/) with very different economics. Quick questions get cheaper every year, with inference prices falling 5–10x annually (he cites Epoch AI's estimate of
 
-## 8. [Signal] Jamin Ball: Chinese labs now carry two-thirds of open-model tokens on OpenRouter
+## 8. [Signal] Huawei's Ascend roadmap targets yearly chips, starting with 960DT in Q1 2027
 
-- Published: Sun, 06 Dec 2026 19:12:13 GMT
-- Link: https://cloudedjudgement.substack.com/p/clouded-judgement-12426-have-us-open
+- Published: Mon, 07 Dec 2026 22:21:34 GMT
+- Link: https://hothardware.com/news/huawei-ascend-980-and-960-to-take-on-nvidia-rubin
 
-Chinese labs' share of open-weight model tokens routed through OpenRouter rose from 23% in January to 66% in November, while US labs fell from nearly two-thirds to under 20%, according to [Jamin Ball's Clouded Judgement](https://cloudedjudgement.substack.com/p/clouded-judgement-12426-have-us-open),
+Huawei has pulled its Ascend 960DT accelerator forward from late 2027 to the first quarter of 2027, with the Ascend 960PR following in the third quarter, [HotHardware reports](https://hothardware.com/news/huawei-ascend-980-and-960-to-take-on-nvidia-rubin), and has committed to an annual release cade
