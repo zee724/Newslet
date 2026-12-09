@@ -1,61 +1,61 @@
 # NOOPS Daily Briefing
 
-- Generated at: 2026-12-08 10:54 UTC
+- Generated at: 2026-12-09 11:18 UTC
 - Feed: https://noops.au/rss
 - Items: 8
 
-## 1. [Signal] Tesla and SpaceX end merger talks, citing valuation among unresolved terms
+## 1. [Signal] DOJ adds a Megaspeed-linked executive to Nvidia server-diversion indictment
 
-- Published: Mon, 07 Dec 2026 22:21:34 GMT
-- Link: https://arstechnica.com/space/2026/12/spacex-and-tesla-abandon-merger-cant-agree-on-how-much-tesla-is-worth/
+- Published: Tue, 08 Dec 2026 23:49:49 GMT
+- Link: https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html
 
-Tesla disclosed in a regulatory filing on Monday 7 December (US time) that it and SpaceX have ended talks on combining, [Ars Technica reported](https://arstechnica.com/space/2026/12/spacex-and-tesla-abandon-merger-cant-agree-on-how-much-tesla-is-worth/). The filing says the two special committees we
+The US Department of Justice on Tuesday 8 December unsealed a superseding indictment in the Southern District of New York that charges Shuwei "Sam" Shao, a 52-year-old Chinese national, with conspiring to divert servers containing Nvidia GPUs to China, [CNBC reported](https://www.cnbc.com/2026/12/08
 
-## 2. [Signal] Reuters: NSA weighs clearances and limits on AI labs' cryptography research
+## 2. [Signal] CBS: Nvidia's China approval for Mellanox carried a secret no-onshoring term
 
-- Published: Mon, 07 Dec 2026 22:21:34 GMT
-- Link: https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/
+- Published: Tue, 08 Dec 2026 23:49:49 GMT
+- Link: https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/
 
-The US National Security Agency is weighing restrictions on AI-powered cryptography research by AI companies, [Reuters reported on 6 December](https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/), citing two people familiar with the matter who spoke an
+CBS News reports that when China's State Administration for Market Regulation approved Nvidia's US$6.9bn purchase of Mellanox in 2020, two of its seven conditions were kept confidential, and that one, as described in a readout of general counsel Tim Teter's 2 December congressional interview, was a
 
-## 3. [Signal] Gemini 4 Carbon API rates double as discounts end; Airbus stress-tests for 5x
+## 3. [Signal] Microsoft's Brad Smith asks Congress for AI safety law in the first half of 2027
 
-- Published: Mon, 07 Dec 2026 22:21:34 GMT
-- Link: https://www.theregister.com/ai-and-ml/2026/12/07/google-doubles-api-prices-for-gemini-coding-models/5315004
+- Published: Tue, 08 Dec 2026 23:49:49 GMT
+- Link: https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/
 
-Google's API pricing page now lists Standard-tier rates for Gemini 4 Carbon and Argon at US$4 per million input tokens, up from US$2, and US$20 per million output tokens, up from US$10, [The Register reported on 7 December](https://www.theregister.com/ai-and-ml/2026/12/07/google-doubles-api-prices-f
+In a [blog post and white paper](https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/) on 8 December, Microsoft president and vice chair Brad Smith asked Congress to pass "comprehensive and ambitious" bipartisan AI safety legislation in the first half of 2027. He proposes five steps: leg
 
-## 4. [Signal] CBS: Nvidia distributor partner VSTECS has Chinese state and military links
+## 4. [Signal] CNBC sources: some Nvidia server sellers favour US buyers under new BIS rules
 
-- Published: Mon, 07 Dec 2026 22:21:34 GMT
-- Link: https://www.cbsnews.com/news/nvidia-core-partner-part-owned-beijing-links-chinese-military/
+- Published: Tue, 08 Dec 2026 23:49:49 GMT
+- Link: https://www.cnbc.com/2026/12/08/nvidia-chip-sellers-us-data-centers.html
 
-A CBS News investigation published on 4 December reports that VSTECS, a Hong Kong-headquartered, Cayman-incorporated tech distributor and cloud company that calls itself "a core strategic partner of NVIDIA" in South-East Asia, is partly owned by a Chinese state-controlled company and has links to th
+Some sellers of Nvidia AI servers are prioritising orders for US data centres, four people familiar with the matter [told CNBC](https://www.cnbc.com/2026/12/08/nvidia-chip-sellers-us-data-centers.html), because Commerce Department rules that took effect on 19 November can require more stringent comp
 
-## 5. [Signal] AMD says China data-centre GPU sales were 'not material' as scrutiny spreads
+## 5. [Signal] Meta cuts Muse Ember prices 30% with 1.1; Artificial Analysis scores it 41
 
-- Published: Mon, 07 Dec 2026 22:21:34 GMT
-- Link: https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html
+- Published: Tue, 08 Dec 2026 23:49:49 GMT
+- Link: https://research.meta.ai/blog/muse-ember-1-1
 
-AMD's sales of data-centre GPUs into China were "not material" in the previous two quarters, chief financial officer Jean Hu told a UBS investor conference, [CNBC reported on 7 December](https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html). Customers billed in China and Hong Kong a
+Meta released [Muse Ember 1.1](https://research.meta.ai/blog/muse-ember-1-1) on 8 December, saying it is smarter across agents, coding and multimodal work than Ember 1.0 "at about half the cost per task". Meta says a more efficient architecture means that with 256K tokens of context, 1.1 costs about
 
-## 6. [Signal] Nadella puts cost per outcome alongside model capability as a second frontier
+## 6. [Signal] Axios: US asked labs to pause cryptography work; NSA quietly vets new models
 
-- Published: Mon, 07 Dec 2026 22:21:34 GMT
-- Link: https://x.com/satyanadella/article/2129601701812592963
+- Published: Tue, 08 Dec 2026 23:49:49 GMT
+- Link: https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models
 
-Microsoft chief executive Satya Nadella has published an essay, ["The Two Frontiers of Intelligence"](https://x.com/satyanadella/article/2129601701812592963), arguing that alongside the race to build more capable, aligned models sits a second race he calls the cost-to-outcome frontier: delivering ve
+Axios reported on 6 December that the Trump administration asked AI labs to pause work on cryptography, and that the NSA "scrutinizes — and occasionally slows — unreleased models more thoroughly than publicly known", which Axios's Jim VandeHei likened to "a secret regulatory regime". We could not re
 
-## 7. [Signal] Tunguz: agent token use squeezes AI margins, citing Harvey's reported -50%
+## 7. [Signal] Writer's benchmark finds Claude models silently override instructions most
 
-- Published: Mon, 07 Dec 2026 22:21:34 GMT
-- Link: https://tomtunguz.com/how-prices-change-with-user-sophistication-in-ai/
+- Published: Tue, 08 Dec 2026 23:49:49 GMT
+- Link: https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165
 
-Tom Tunguz of Theory Ventures argues that [AI software now runs in two phases](https://tomtunguz.com/how-prices-change-with-user-sophistication-in-ai/) with very different economics. Quick questions get cheaper every year, with inference prices falling 5–10x annually (he cites Epoch AI's estimate of
+A report by Waseem AlShikh, chief technology officer of enterprise AI platform Writer, tests 15 models on IntentBench, 145 prompts that check whether a model silently overrides instructions in lawful enterprise drafting, HR policy, healthcare operations, financial compliance and software tasks, [The
 
-## 8. [Signal] Huawei's Ascend roadmap targets yearly chips, starting with 960DT in Q1 2027
+## 8. [Signal] Alpöge claims abc and other number-theory results made 'heavily using Claude'
 
-- Published: Mon, 07 Dec 2026 22:21:34 GMT
-- Link: https://hothardware.com/news/huawei-ascend-980-and-960-to-take-on-nvidia-rubin
+- Published: Tue, 08 Dec 2026 23:49:49 GMT
+- Link: https://x.com/__alpoge__/status/2130080183470411888
 
-Huawei has pulled its Ascend 960DT accelerator forward from late 2027 to the first quarter of 2027, with the Ascend 960PR following in the third quarter, [HotHardware reports](https://hothardware.com/news/huawei-ascend-980-and-960-to-take-on-nvidia-rubin), and has committed to an annual release cade
+Mathematician Levent Alpöge [posted on X](https://x.com/__alpoge__/status/2130080183470411888) that he and "an anonymous-for-now colleague" had obtained, "heavily heavily using Claude", a list of results that includes the abc conjecture over number fields, effective versions of Roth and Mordell, Voj
