@@ -1,61 +1,61 @@
 # NOOPS Daily Briefing
 
-- Generated at: 2026-12-09 11:18 UTC
+- Generated at: 2026-12-10 14:26 UTC
 - Feed: https://noops.au/rss
 - Items: 8
 
-## 1. [Signal] DOJ adds a Megaspeed-linked executive to Nvidia server-diversion indictment
+## 1. [Signal] OpenRouter: agents sent 79% of its tokens by November; open weights took 78%
 
-- Published: Tue, 08 Dec 2026 23:49:49 GMT
-- Link: https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html
+- Published: Wed, 09 Dec 2026 22:42:43 GMT
+- Link: https://openrouter.ai/state-of-ai/2026
 
-The US Department of Justice on Tuesday 8 December unsealed a superseding indictment in the Southern District of New York that charges Shuwei "Sam" Shao, a 52-year-old Chinese national, with conspiring to divert servers containing Nvidia GPUs to China, [CNBC reported](https://www.cnbc.com/2026/12/08
+OpenRouter has published [its State of AI 2026 report](https://openrouter.ai/state-of-ai/2026), covering 3.13 quadrillion tokens and 209 billion requests routed through its API from December 2025 to November 2026. In the week of 1 December 2025 the platform processed 5.4 trillion tokens; in the last
 
-## 2. [Signal] CBS: Nvidia's China approval for Mellanox carried a secret no-onshoring term
+## 2. [Signal] Google's 'minis' and OpenAI's Dots both get email addresses of their own
 
-- Published: Tue, 08 Dec 2026 23:49:49 GMT
-- Link: https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/
+- Published: Wed, 09 Dec 2026 22:42:43 GMT
+- Link: https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html
 
-CBS News reports that when China's State Administration for Market Regulation approved Nvidia's US$6.9bn purchase of Mellanox in 2020, two of its seven conditions were kept confidential, and that one, as described in a readout of general counsel Tim Teter's 2 December congressional interview, was a
+Google on Wednesday began a global rollout of its Gemini agent and introduced "minis", AI co-workers that get their own corporate email addresses, calendars and Google Drive accounts, [CNBC reported](https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html). Minis can be tagged in group ch
 
-## 3. [Signal] Microsoft's Brad Smith asks Congress for AI safety law in the first half of 2027
+## 3. [Signal] Anthropic bars Claude from breaking cryptography; NYT sources point to ECC
 
-- Published: Tue, 08 Dec 2026 23:49:49 GMT
-- Link: https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/
+- Published: Wed, 09 Dec 2026 22:42:43 GMT
+- Link: https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html
 
-In a [blog post and white paper](https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/) on 8 December, Microsoft president and vice chair Brad Smith asked Congress to pass "comprehensive and ambitious" bipartisan AI safety legislation in the first half of 2027. He proposes five steps: leg
+Anthropic said on Tuesday that it has expanded its cyber safeguards to stop Claude from advancing methods to "break widely used cryptography deployed in real-world systems", [CNBC reported](https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html). The safeguards are live across Claude
 
-## 4. [Signal] CNBC sources: some Nvidia server sellers favour US buyers under new BIS rules
+## 4. [Signal] GitHub says Copilot Fusion tops a coding-agent index at a third of the cost
 
-- Published: Tue, 08 Dec 2026 23:49:49 GMT
-- Link: https://www.cnbc.com/2026/12/08/nvidia-chip-sellers-us-data-centers.html
+- Published: Wed, 09 Dec 2026 22:42:43 GMT
+- Link: https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/
 
-Some sellers of Nvidia AI servers are prioritising orders for US data centres, four people familiar with the matter [told CNBC](https://www.cnbc.com/2026/12/08/nvidia-chip-sellers-us-data-centers.html), because Commerce Department rules that took effect on 19 November can require more stringent comp
+GitHub has made Copilot Fusion generally available on all Copilot plans, and [says it ranks first](https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/) of 17 agents on the Artificial Analysis Coding Agent Index v2.1, with a score of 60, at the lowest cost pe
 
-## 5. [Signal] Meta cuts Muse Ember prices 30% with 1.1; Artificial Analysis scores it 41
+## 5. [Signal] Nvidia's CDS sits near 136bp as S&P's CreditWatch review runs its course
 
-- Published: Tue, 08 Dec 2026 23:49:49 GMT
-- Link: https://research.meta.ai/blog/muse-ember-1-1
+- Published: Wed, 09 Dec 2026 22:42:43 GMT
+- Link: https://www.cnbc.com/2026/12/08/nvidia-credit-rating-jensen-huang.html
 
-Meta released [Muse Ember 1.1](https://research.meta.ai/blog/muse-ember-1-1) on 8 December, saying it is smarter across agents, coding and multimodal work than Ember 1.0 "at about half the cost per task". Meta says a more efficient architecture means that with 256K tokens of context, 1.1 costs about
+Nvidia's credit is now carrying its governance problem, [CNBC reports](https://www.cnbc.com/2026/12/08/nvidia-credit-rating-jensen-huang.html). S&P Global Ratings put Nvidia's AA rating on CreditWatch with negative implications in late November, as [noted at the time](https://noops.au/signal/597aaf5
 
-## 6. [Signal] Axios: US asked labs to pause cryptography work; NSA quietly vets new models
+## 6. [Signal] House Intelligence to press Huang on espionage exposure in a classified briefing
 
-- Published: Tue, 08 Dec 2026 23:49:49 GMT
-- Link: https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models
+- Published: Wed, 09 Dec 2026 22:42:43 GMT
+- Link: https://www.cnbc.com/2026/12/09/house-intel-crawford-jensen-huang-chinese-espionage-nvidia.html
 
-Axios reported on 6 December that the Trump administration asked AI labs to pause work on cryptography, and that the NSA "scrutinizes — and occasionally slows — unreleased models more thoroughly than publicly known", which Axios's Jim VandeHei likened to "a secret regulatory regime". We could not re
+Nvidia chief executive Jensen Huang was due on Thursday, US time, to sit a closed-door, classified briefing before the House Intelligence Committee, [CNBC reports](https://www.cnbc.com/2026/12/09/house-intel-crawford-jensen-huang-chinese-espionage-nvidia.html). Committee chair Rick Crawford said he
 
-## 7. [Signal] Writer's benchmark finds Claude models silently override instructions most
+## 7. [Signal] Gittins argues data-centre building helped drive the RBA's fifth hike of 2026
 
-- Published: Tue, 08 Dec 2026 23:49:49 GMT
-- Link: https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165
+- Published: Wed, 09 Dec 2026 22:42:43 GMT
+- Link: https://www.smh.com.au/business/the-economy/how-data-centres-power-ai-and-higher-interest-rates-20261209-p61kpv.html
 
-A report by Waseem AlShikh, chief technology officer of enterprise AI platform Writer, tests 15 models on IntentBench, 145 prompts that check whether a model silently overrides instructions in lawful enterprise drafting, HR policy, healthcare operations, financial compliance and software tasks, [The
+Ross Gittins, economics editor of the Sydney Morning Herald, argues that the data-centre construction boom is now a monetary-policy variable in Australia. In [a column on data centres and rates](https://www.smh.com.au/business/the-economy/how-data-centres-power-ai-and-higher-interest-rates-20261209-
 
-## 8. [Signal] Alpöge claims abc and other number-theory results made 'heavily using Claude'
+## 8. [Signal] Synergy: colocation revenue tops US$20bn a quarter as hyperscalers take 42%
 
-- Published: Tue, 08 Dec 2026 23:49:49 GMT
-- Link: https://x.com/__alpoge__/status/2130080183470411888
+- Published: Wed, 09 Dec 2026 22:42:43 GMT
+- Link: https://www.theregister.com/off-prem/2026/12/09/ai-appetite-pushes-colocation-revenue-past-20b-a-quarter/5315615
 
-Mathematician Levent Alpöge [posted on X](https://x.com/__alpoge__/status/2130080183470411888) that he and "an anonymous-for-now colleague" had obtained, "heavily heavily using Claude", a list of results that includes the abc conjecture over number fields, effective versions of Roth and Mordell, Voj
+Global colocation revenue reached US$20.3bn in the third quarter of 2026, up 18% on a year earlier, according to Synergy Research Group, [as The Register reports](https://www.theregister.com/off-prem/2026/12/09/ai-appetite-pushes-colocation-revenue-past-20b-a-quarter/5315615). Growth averaged 17% ac
