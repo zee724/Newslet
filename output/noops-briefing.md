@@ -1,6 +1,6 @@
 # NOOPS Daily Briefing
 
-- Generated at: 2026-12-12 14:46 UTC
+- Generated at: 2026-12-13 13:26 UTC
 - Feed: https://noops.au/rss
 - Items: 8
 
