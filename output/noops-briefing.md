@@ -1,61 +1,61 @@
 # NOOPS Daily Briefing
 
-- Generated at: 2026-12-13 13:26 UTC
+- Generated at: 2026-12-14 14:00 UTC
 - Feed: https://noops.au/rss
 - Items: 8
 
-## 1. [Signal] OpenRouter: agents sent 79% of its tokens by November; open weights took 78%
+## 1. [Signal] OpenAI ships GPT-6.3 Astra a month after 6.2's cool reception
 
-- Published: Wed, 09 Dec 2026 22:42:43 GMT
-- Link: https://openrouter.ai/state-of-ai/2026
+- Published: Sun, 13 Dec 2026 23:12:57 GMT
+- Link: https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html
 
-OpenRouter has published [its State of AI 2026 report](https://openrouter.ai/state-of-ai/2026), covering 3.13 quadrillion tokens and 209 billion requests routed through its API from December 2025 to November 2026. In the week of 1 December 2025 the platform processed 5.4 trillion tokens; in the last
+OpenAI released GPT-6.3 Astra on Friday, roughly a month after GPT-6.2 Astra. OpenAI says the model scores higher than Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1 at one-tenth of Fable's cost per task, can perceive sound and motion directly for the first time, and handles engineering wo
 
-## 2. [Signal] Google's 'minis' and OpenAI's Dots both get email addresses of their own
+## 2. [Signal] GPT-5.2 vs Muse Ember 1.1: US$2,304 against US$74 to run the AA index
 
-- Published: Wed, 09 Dec 2026 22:42:43 GMT
-- Link: https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html
+- Published: Sun, 13 Dec 2026 23:12:57 GMT
+- Link: https://artificialanalysis.ai/models/muse-ember-1-1
 
-Google on Wednesday began a global rollout of its Gemini agent and introduced "minis", AI co-workers that get their own corporate email addresses, calendars and Google Drive accounts, [CNBC reported](https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html). Minis can be tagged in group ch
+Mark totted up the cost of running the full Artificial Analysis Intelligence Index on two models a year apart. On the index's cost-to-run figures, GPT-5.2, released on 11 December 2025, costs US$2,304 for the full run. Meta's Muse Ember 1.1, released this week, costs US$74 (Artificial Analysis lists
 
-## 3. [Signal] Anthropic bars Claude from breaking cryptography; NYT sources point to ECC
+## 3. [Signal] Nvidia to keep ownership of systems it supplies to 'regional cloud providers'
 
-- Published: Wed, 09 Dec 2026 22:42:43 GMT
-- Link: https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html
+- Published: Sun, 13 Dec 2026 23:12:57 GMT
+- Link: https://www.theregister.com/systems/2026/12/11/nvidia-wont-sell-gpus-to-regional-cloud-providers-will-ship-entire-systems-it-owns-instead/5315995
 
-Anthropic said on Tuesday that it has expanded its cyber safeguards to stop Claude from advancing methods to "break widely used cryptography deployed in real-world systems", [CNBC reported](https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html). The safeguards are live across Claude
+In prepared remarks to the House Intelligence Committee, Jensen Huang said Nvidia would stop selling hardware outright to what he called "regional cloud providers". Instead it would "supply complete, integrated computer systems and retain ownership of them for their entire useful life". Nvidia will
 
-## 4. [Signal] GitHub says Copilot Fusion tops a coding-agent index at a third of the cost
+## 4. [Signal] IDC: Q3 server revenue nearly doubles to a record US$227.6bn
 
-- Published: Wed, 09 Dec 2026 22:42:43 GMT
-- Link: https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/
+- Published: Sun, 13 Dec 2026 23:12:57 GMT
+- Link: https://www.theregister.com/systems/2026/12/11/server-industry-revenue-nearly-doubles-as-ai-sucks-the-life-out-of-everything-else/5316095
 
-GitHub has made Copilot Fusion generally available on all Copilot plans, and [says it ranks first](https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/) of 17 agents on the Artificial Analysis Coding Agent Index v2.1, with a score of 60, at the lowest cost pe
+IDC says global server revenue reached US$227.6bn in the third quarter of 2026, up 97.3% year on year and the largest quarterly total on record. The previous record was US$166.3bn in Q2. GPU-accelerated servers made up US$130.4bn, or 57.3%. Servers with other accelerators reached US$27.3bn, up 134%.
 
-## 5. [Signal] Nvidia's CDS sits near 136bp as S&P's CreditWatch review runs its course
+## 5. [Signal] Reuters: DeepSeek weighs a US$250bn Shanghai IPO, filing by early February
 
-- Published: Wed, 09 Dec 2026 22:42:43 GMT
-- Link: https://www.cnbc.com/2026/12/08/nvidia-credit-rating-jensen-huang.html
+- Published: Sun, 13 Dec 2026 23:12:57 GMT
+- Link: https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/
 
-Nvidia's credit is now carrying its governance problem, [CNBC reports](https://www.cnbc.com/2026/12/08/nvidia-credit-rating-jensen-huang.html). S&P Global Ratings put Nvidia's AA rating on CreditWatch with negative implications in late November, as [noted at the time](https://noops.au/signal/597aaf5
+Reuters reports that DeepSeek is seeking a valuation of around US$250bn in an initial public offering, citing two people with knowledge of the matter. It aims to file for a listing on Shanghai's STAR Market by 6 February, with a debut expected around the middle of 2027. The figure would be nearly th
 
-## 6. [Signal] House Intelligence to press Huang on espionage exposure in a classified briefing
+## 6. [Signal] Cryptographers' open letter asks Anthropic and OpenAI to restore model access
 
-- Published: Wed, 09 Dec 2026 22:42:43 GMT
-- Link: https://www.cnbc.com/2026/12/09/house-intel-crawford-jensen-huang-chinese-espionage-nvidia.html
+- Published: Sun, 13 Dec 2026 23:12:57 GMT
+- Link: https://cryptography-letter.ai/
 
-Nvidia chief executive Jensen Huang was due on Thursday, US time, to sit a closed-door, classified briefing before the House Intelligence Committee, [CNBC reports](https://www.cnbc.com/2026/12/09/house-intel-crawford-jensen-huang-chinese-espionage-nvidia.html). Committee chair Rick Crawford said he
+An open letter from members of the cryptography research community calls on Anthropic and OpenAI to "change course" and give cryptographers access to state-of-the-art models "under narrow safeguards against misuse". It responds to restrictions both companies introduced after AI revealed weaknesses i
 
-## 7. [Signal] Gittins argues data-centre building helped drive the RBA's fifth hike of 2026
+## 7. [Signal] Axios: officials say frontier AI is trained in loosely secured offices
 
-- Published: Wed, 09 Dec 2026 22:42:43 GMT
-- Link: https://www.smh.com.au/business/the-economy/how-data-centres-power-ai-and-higher-interest-rates-20261209-p61kpv.html
+- Published: Sun, 13 Dec 2026 23:12:57 GMT
+- Link: https://www.axios.com/2026/12/10/ai-nsa-safety-offices
 
-Ross Gittins, economics editor of the Sydney Morning Herald, argues that the data-centre construction boom is now a monetary-policy variable in Australia. In [a column on data centres and rates](https://www.smh.com.au/business/the-economy/how-data-centres-power-ai-and-higher-interest-rates-20261209-
+Axios reports, citing multiple officials, that the most powerful AI models are being built in "ordinary, loosely secured office buildings" in the Bay Area that national-security officials consider highly vulnerable to hacking or espionage. One senior official called the companies "reckless" for givi
 
-## 8. [Signal] Synergy: colocation revenue tops US$20bn a quarter as hyperscalers take 42%
+## 8. [Signal] Zyphra's 8B diffusion model posts 61% on SWE-bench Verified as a bulk subagent
 
-- Published: Wed, 09 Dec 2026 22:42:43 GMT
-- Link: https://www.theregister.com/off-prem/2026/12/09/ai-appetite-pushes-colocation-revenue-past-20b-a-quarter/5315615
+- Published: Sun, 13 Dec 2026 23:12:57 GMT
+- Link: https://www.zyphra.com/our-work/zaya1.5-8b-diffusion
 
-Global colocation revenue reached US$20.3bn in the third quarter of 2026, up 18% on a year earlier, according to Synergy Research Group, [as The Register reports](https://www.theregister.com/off-prem/2026/12/09/ai-appetite-pushes-colocation-revenue-past-20b-a-quarter/5315615). Growth averaged 17% ac
+Zyphra has released ZAYA1.5-8B-Diffusion under Apache 2.0. It is a self-speculative diffusion language model with 8.8bn total and 1.3bn active parameters, and the same weights draft a block of tokens by masked diffusion and verify it autoregressively in one forward pass. Zyphra reports 61.1% on SWE-
