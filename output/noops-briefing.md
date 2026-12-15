@@ -1,61 +1,61 @@
 # NOOPS Daily Briefing
 
-- Generated at: 2026-12-14 14:00 UTC
+- Generated at: 2026-12-15 19:30 UTC
 - Feed: https://noops.au/rss
 - Items: 8
 
-## 1. [Signal] OpenAI ships GPT-6.3 Astra a month after 6.2's cool reception
+## 1. [Signal] Klay Group's Ebrahim: an Nvidia guidance cut could help chip stocks find a floor
 
-- Published: Sun, 13 Dec 2026 23:12:57 GMT
-- Link: https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html
+- Published: Tue, 15 Dec 2026 00:31:55 GMT
+- Link: https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html
 
-OpenAI released GPT-6.3 Astra on Friday, roughly a month after GPT-6.2 Astra. OpenAI says the model scores higher than Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1 at one-tenth of Fable's cost per task, can perceive sound and motion directly for the first time, and handles engineering wo
+Nvidia should cut its outlook for calendar 2027 revenue growth from about 75% to between 55% and 60% when it reports in the first quarter, Aadil Ebrahim, head of equities at Klay Group, [told CNBC on Monday](https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-k
 
-## 2. [Signal] GPT-5.2 vs Muse Ember 1.1: US$2,304 against US$74 to run the AA index
+## 2. [Signal] Dutch take their fight against the MATCH Act's ASML curbs to Trump at the G20
 
-- Published: Sun, 13 Dec 2026 23:12:57 GMT
-- Link: https://artificialanalysis.ai/models/muse-ember-1-1
+- Published: Tue, 15 Dec 2026 00:31:55 GMT
+- Link: https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html
 
-Mark totted up the cost of running the full Artificial Analysis Intelligence Index on two models a year apart. On the index's cost-to-run figures, GPT-5.2, released on 11 December 2025, costs US$2,304 for the full run. Meta's Muse Ember 1.1, released this week, costs US$74 (Artificial Analysis lists
+Dutch Prime Minister Rob Jetten plans to raise proposed US curbs on chipmaking equipment directly with President Trump at the G20 summit in Doral, Florida, this week, [CNBC reports](https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html). The Multilateral Alignment of Technology Controls on
 
-## 3. [Signal] Nvidia to keep ownership of systems it supplies to 'regional cloud providers'
+## 3. [Signal] JPMorgan's M&A head sees AI build-out peak in 2027, then plateau for years
 
-- Published: Sun, 13 Dec 2026 23:12:57 GMT
-- Link: https://www.theregister.com/systems/2026/12/11/nvidia-wont-sell-gpus-to-regional-cloud-providers-will-ship-entire-systems-it-owns-instead/5315995
+- Published: Tue, 15 Dec 2026 00:31:55 GMT
+- Link: https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html
 
-In prepared remarks to the House Intelligence Committee, Jensen Huang said Nvidia would stop selling hardware outright to what he called "regional cloud providers". Instead it would "supply complete, integrated computer systems and retain ownership of them for their entire useful life". Nvidia will
+AI infrastructure spending will probably hit "maximum velocity" in 2027 and then plateau for three or four years, Charlie Bouckaert, JPMorgan Chase's global head of mergers and acquisitions, [told CNBC](https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html). Capital expend
 
-## 4. [Signal] IDC: Q3 server revenue nearly doubles to a record US$227.6bn
+## 4. [Signal] Kiwoom sees memory prices easing in 2027 as Wikimedia's hardware bill triples
 
-- Published: Sun, 13 Dec 2026 23:12:57 GMT
-- Link: https://www.theregister.com/systems/2026/12/11/server-industry-revenue-nearly-doubles-as-ai-sucks-the-life-out-of-everything-else/5316095
+- Published: Tue, 15 Dec 2026 00:31:55 GMT
+- Link: https://www.theregister.com/personal-tech/2026/12/14/memory-price-relief-could-arrive-in-early-2027-as-device-demand-slumps/5316466
 
-IDC says global server revenue reached US$227.6bn in the third quarter of 2026, up 97.3% year on year and the largest quarterly total on record. The previous record was US$166.3bn in Q2. GPU-accelerated servers made up US$130.4bn, or 57.3%. Servers with other accelerators reached US$27.3bn, up 134%.
+Commodity memory prices could start falling in early 2027, Kiwoom Securities said in a 14 December note [reported by The Register](https://www.theregister.com/personal-tech/2026/12/14/memory-price-relief-could-arrive-in-early-2027-as-device-demand-slumps/5316466), with NAND declines in the first qua
 
-## 5. [Signal] Reuters: DeepSeek weighs a US$250bn Shanghai IPO, filing by early February
+## 5. [Signal] AI Hulud worm targets coding agents by planting configuration files in repos
 
-- Published: Sun, 13 Dec 2026 23:12:57 GMT
-- Link: https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/
+- Published: Tue, 15 Dec 2026 00:31:55 GMT
+- Link: https://www.air.security/blog-posts/ai-hulud
 
-Reuters reports that DeepSeek is seeking a valuation of around US$250bn in an initial public offering, citing two people with knowledge of the matter. It aims to file for a listing on Shanghai's STAR Market by 6 February, with a debut expected around the middle of 2027. The figure would be nearly th
+AIR Research Lab has [disclosed a live campaign it calls AI Hulud](https://www.air.security/blog-posts/ai-hulud), a variant of the Shai-Hulud worm that targets coding agents rather than developers. Using stolen GitHub tokens, the operator commits agent configuration files into repositories the victi
 
-## 6. [Signal] Cryptographers' open letter asks Anthropic and OpenAI to restore model access
+## 6. [Signal] DeepSeek's V4.1-Flash update was trained jointly on Nvidia and Ascend chips
 
-- Published: Sun, 13 Dec 2026 23:12:57 GMT
-- Link: https://cryptography-letter.ai/
+- Published: Tue, 15 Dec 2026 00:31:55 GMT
+- Link: https://api-docs.deepseek.com/news/news261214
 
-An open letter from members of the cryptography research community calls on Anthropic and OpenAI to "change course" and give cryptographers access to state-of-the-art models "under narrow safeguards against misuse". It responds to restrictions both companies introduced after AI revealed weaknesses i
+DeepSeek released [V4.1-Flash-1214](https://api-docs.deepseek.com/news/news261214/) on 14 December, live across its web app, mobile app and API at unchanged prices, with open weights on Hugging Face and ModelScope. The company's [API change log](https://api-docs.deepseek.com/updates/) says the model
 
-## 7. [Signal] Axios: officials say frontier AI is trained in loosely secured offices
+## 7. [Signal] Google's third try at a consumer agent can call, shop and sign in for users
 
-- Published: Sun, 13 Dec 2026 23:12:57 GMT
-- Link: https://www.axios.com/2026/12/10/ai-nsa-safety-offices
+- Published: Tue, 15 Dec 2026 00:31:55 GMT
+- Link: https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html
 
-Axios reports, citing multiple officials, that the most powerful AI models are being built in "ordinary, loosely secured office buildings" in the Bay Area that national-security officials consider highly vulnerable to hacking or espionage. One senior official called the companies "reckless" for givi
+Google has begun rolling out a redesigned Gemini Agent, free in the US, Canada, Australia and South Korea, that works through a single continuing conversation and can make phone calls, shop, monitor prices, sign in to websites and manage email and calendars, [CNBC reports](https://www.cnbc.com/2026/
 
-## 8. [Signal] Zyphra's 8B diffusion model posts 61% on SWE-bench Verified as a bulk subagent
+## 8. [Signal] Ternus rejects 'passive' AI label as Gurman reports four Apple devices for 2027
 
-- Published: Sun, 13 Dec 2026 23:12:57 GMT
-- Link: https://www.zyphra.com/our-work/zaya1.5-8b-diffusion
+- Published: Tue, 15 Dec 2026 00:31:55 GMT
+- Link: https://www.macrumors.com/2026/12/14/apple-plans-four-ai-product-launches
 
-Zyphra has released ZAYA1.5-8B-Diffusion under Apache 2.0. It is a self-speculative diffusion language model with 8.8bn total and 1.3bn active parameters, and the same weights draft a block of tokens by masked diffusion and verify it autoregressively in one forward pass. Zyphra reports 61.1% on SWE-
+Apple chief executive John Ternus told the OMR Podcast that Apple is not "taking on a passive role" in AI and wants its devices "to be the best devices for all forms of AI", [MacRumors reports](https://www.macrumors.com/2026/12/14/apple-john-ternus-uses-siri-rejects-passive-label/). He said Siri AI
