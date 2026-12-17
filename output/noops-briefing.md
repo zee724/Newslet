@@ -1,61 +1,61 @@
 # NOOPS Daily Briefing
 
-- Generated at: 2026-12-16 11:43 UTC
+- Generated at: 2026-12-17 05:50 UTC
 - Feed: https://noops.au/rss
 - Items: 8
 
-## 1. [Signal] Oracle beats on cloud revenue as its backlog dips 4% on the quarter to US$638bn
+## 1. [Signal] Samsung lifts its Texas chip plan to up to US$133bn, adding three fabs
 
-- Published: Tue, 15 Dec 2026 19:58:30 GMT
-- Link: https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html
+- Published: Wed, 16 Dec 2026 20:26:47 GMT
+- Link: https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html
 
-Oracle's fiscal second-quarter results, [reported on Monday 14 December](https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html), beat consensus on both lines: adjusted earnings of US$2.04 a share against US$1.89 expected, and revenue of US$22.1bn against US$21.32bn, according to L
+Samsung said on Wednesday that it will raise its planned Texas investment from US$37bn to up to US$133bn and build three more chip fabrication plants, on top of the two advanced fabs already under way in Taylor, [CNBC reported](https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html).
 
-## 2. [Signal] Cloudflare's US$8.6bn AI deal includes US$7.9bn of CPU; Workers go on-premises
+## 2. [Signal] Xinhua says Trump and Xi agreed to cooperate on chips; no US readout yet
 
-- Published: Tue, 15 Dec 2026 19:58:30 GMT
-- Link: https://www.theregister.com/systems/2026/12/15/cloudflare-says-the-world-doesnt-have-enough-cpus-to-run-agents-so-it-wants-to-use-yours/5316603
+- Published: Wed, 16 Dec 2026 20:26:47 GMT
+- Link: https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/
 
-Cloudflare on Monday announced a seven-year agreement worth more than US$8.6bn with an unnamed "leading U.S.-based AI company", [CNBC reported](https://www.cnbc.com/2026/12/14/cloudflare-ceo-ai-will-make-the-internet-safer-but-expect-some-disruption-first.html). According to Cloudflare's release, as
+Chinese state media says Donald Trump offered to export more chips to China at a private dinner with Xi Jinping on Tuesday, at the end of the G20 leaders' meeting in Miami. According to Xinhua, "both sides agreed to carry out cooperation in the field of chips to achieve mutual benefit and win-win re
 
-## 3. [Signal] Texas audit: data-centre sites report 184GW; two-thirds surveyed lack customers
+## 3. [Signal] Apple commits about US$8.5bn to Micron for US-made modem memory from 2028
 
-- Published: Tue, 15 Dec 2026 19:58:30 GMT
-- Link: https://www.cnbc.com/2026/12/14/texas-ai-articial-intelligence-data-center-electric-grid-demand.html
+- Published: Wed, 16 Dec 2026 20:26:47 GMT
+- Link: https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/
 
-An audit by the Electric Reliability Council of Texas and the state Public Utility Commission, ordered by outgoing Governor Greg Abbott, found that data centres seeking grid connection expect total peak demand of 184 gigawatts by 2032, [CNBC reports](https://www.cnbc.com/2026/12/14/texas-ai-articial
+Apple and Micron announced on 16 December a set of agreements under which Apple makes [approximately US$8.5bn in direct financial commitments](https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/) for memory purchases from Micron's plant in Manassas,
 
-## 4. [Signal] NYT: US intelligence chief and a Vance aide helped reassure Nvidia's board
+## 4. [Signal] Tax AI Data Centers Act would levy 10 to 20 cents per kWh on large AI sites
 
-- Published: Tue, 15 Dec 2026 19:58:30 GMT
-- Link: https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html
+- Published: Wed, 16 Dec 2026 20:26:47 GMT
+- Link: https://www.theregister.com/on-prem/2026/12/16/democrats-want-ai-datacenters-to-pay-for-their-power-habit/5317077
 
-The New York Times reported after Monday's close that Director of National Intelligence Jay Clayton and Cliff Sims, Vice President JD Vance's national security adviser, helped reassure Nvidia's board before it reinstated Jensen Huang, [according to CNBC](https://www.cnbc.com/2026/12/15/nvidia-stock-
+Senators Elizabeth Warren and Lisa Blunt Rochester and Representative Brad Schneider introduced the Tax AI Data Centers Act on 15 December. As [The Register summarises the bill](https://www.theregister.com/on-prem/2026/12/16/democrats-want-ai-datacenters-to-pay-for-their-power-habit/5317077), it wou
 
-## 5. [Signal] Mathematicians post a ChatGPT-produced claim that Vaught's conjecture is false
+## 5. [Signal] Speaker-designate Jeffries sets out AI priorities; Landsman introduces FAIR Act
 
-- Published: Tue, 15 Dec 2026 19:58:30 GMT
-- Link: https://hexagonmath.org/2612.01919v1
+- Published: Wed, 16 Dec 2026 20:26:47 GMT
+- Link: https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html
 
-Four mathematicians, Gabriel Conant, James Freitag, Matthew Harrison Trainor and Caroline Terry, have posted [a Hexagon preprint](https://hexagonmath.org/2612.01919v1) dated 14 December arguing that Vaught's conjecture is false in first-order logic. The conjecture, posed by Robert Vaught in 1961, sa
+Incoming House Speaker Hakeem Jeffries on Wednesday released an "AI Bill of Rights", a framework setting out what a Democratic majority will prioritise on AI in the next Congress, [CNBC reported](https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html). Drawn up by the House Democrati
 
-## 6. [Signal] OpenAI's Skydive lets the ChatGPT Mac app operate a computer by voice
+## 6. [Signal] Grenfell's Stripe read: weighted peer-group measure shrinking since October
 
-- Published: Tue, 15 Dec 2026 19:58:30 GMT
-- Link: https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html
+- Published: Wed, 16 Dec 2026 20:26:47 GMT
+- Link: https://mackgrenfell.com/writing/saas-growth-2026
 
-OpenAI on Monday launched Skydive, an interface in the ChatGPT desktop app for macOS that lets users control their computer by speaking or typing, [CNBC reported](https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html). Skydive can see the screen,
+Mack Grenfell, who tracks Stripe's subscription benchmarking data across about 182,000 businesses, argues that the [SaaS revenue downturn started in October](https://mackgrenfell.com/writing/saas-growth-2026). In his update of 15 December, with Stripe's figures to mid-December, the median company ac
 
-## 7. [Signal] Anthropic, OpenAI and Meta disrupt a Russian military recruitment network
+## 7. [Signal] OpenAI test suggests AI may make 'too difficult' bugs exploitable
 
-- Published: Tue, 15 Dec 2026 19:58:30 GMT
-- Link: https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia
+- Published: Wed, 16 Dec 2026 20:26:47 GMT
+- Link: https://openai.com/index/dynamic-weird-machine-programming/
 
-Anthropic, OpenAI and Meta each detected and disrupted activity on their services that formed part of an effort to deceptively recruit foreign nationals to fight for Russia in Ukraine, [Anthropic said in a 15 December report](https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia) th
+OpenAI has published research arguing that some vulnerabilities security teams considered too difficult to exploit "may now be reliably exploitable with AI", and that defenders should revisit how they assess exploitability and prioritise fixes. It calls the technique [dynamic weird machine programmi
 
-## 8. [Signal] OpenAI's Altman and Brockman to float a federal AI agency in Washington
+## 8. [Signal] Google limits its Gemini Titanium cyber model to vetted defenders
 
-- Published: Tue, 15 Dec 2026 19:58:30 GMT
-- Link: https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html
+- Published: Wed, 16 Dec 2026 20:26:47 GMT
+- Link: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/
 
-OpenAI chief executive Sam Altman and president Greg Brockman were due to meet members of Congress and Trump administration officials in Washington on Tuesday 15 December, [CNBC reported](https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html). According to an OpenAI spokesperson
+Google on 16 December introduced [Gemini Titanium, a cybersecurity model](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/) available only to approved partners through a new Fairwind Beacon tier. Access is reserved for vetted critical-in
