@@ -1,61 +1,61 @@
 # NOOPS Daily Briefing
 
-- Generated at: 2026-12-17 05:50 UTC
+- Generated at: 2026-12-18 05:20 UTC
 - Feed: https://noops.au/rss
 - Items: 8
 
-## 1. [Signal] Samsung lifts its Texas chip plan to up to US$133bn, adding three fabs
+## 1. [Signal] NYT: New York AG examines what Nvidia's board knew; Lutnick faces Senate
 
-- Published: Wed, 16 Dec 2026 20:26:47 GMT
-- Link: https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html
+- Published: Thu, 17 Dec 2026 20:44:33 GMT
+- Link: https://www.nytimes.com/2026/12/16/nyregion/nvidia-investigation-jensen-huang-ai-attorney-general.html
 
-Samsung said on Wednesday that it will raise its planned Texas investment from US$37bn to up to US$133bn and build three more chip fabrication plants, on top of the two advanced fabs already under way in Taylor, [CNBC reported](https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html).
+Letitia James, New York's attorney general, has opened an investigation into Nvidia, [The New York Times reported](https://www.nytimes.com/2026/12/16/nyregion/nvidia-investigation-jensen-huang-ai-attorney-general.html) on 16 December, citing three people familiar with it who asked not to be named. A
 
-## 2. [Signal] Xinhua says Trump and Xi agreed to cooperate on chips; no US readout yet
+## 2. [Signal] Four states sue nine AI labs; Trump says Amazon and Microsoft will sign AI pact
 
-- Published: Wed, 16 Dec 2026 20:26:47 GMT
-- Link: https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/
+- Published: Thu, 17 Dec 2026 20:44:33 GMT
+- Link: https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic
 
-Chinese state media says Donald Trump offered to export more chips to China at a private dinner with Xi Jinping on Tuesday, at the end of the G20 leaders' meeting in Miami. According to Xinhua, "both sides agreed to carry out cooperation in the field of chips to achieve mutual benefit and win-win re
+A bipartisan group of attorneys general from Rhode Island, Kentucky, New Mexico and New Hampshire sued nine AI developers in federal court on Wednesday 16 December, [NPR reported](https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic). The defendants are Anthropic, G
 
-## 3. [Signal] Apple commits about US$8.5bn to Micron for US-made modem memory from 2028
+## 3. [Signal] AP: PJM says it may have to cut power to data centres next summer
 
-- Published: Wed, 16 Dec 2026 20:26:47 GMT
-- Link: https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/
+- Published: Thu, 17 Dec 2026 20:44:33 GMT
+- Link: https://apnews.com/article/pjm-states-data-centers-power-electricity-transmission-outages-e7c300d2645e4e9cbeaa42231fc68a00
 
-Apple and Micron announced on 16 December a set of agreements under which Apple makes [approximately US$8.5bn in direct financial commitments](https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/) for memory purchases from Micron's plant in Manassas,
+PJM Interconnection, the largest electric grid operator in the US, said on Wednesday 16 December that it may have to cut power to data centres to avoid imposing rolling outages across the Washington, DC metropolitan area during the hottest days next summer, [the Associated Press reported](https://ap
 
-## 4. [Signal] Tax AI Data Centers Act would levy 10 to 20 cents per kWh on large AI sites
+## 4. [Signal] Goolsbee says AI build-out inflation is 'jumping out of its lane'
 
-- Published: Wed, 16 Dec 2026 20:26:47 GMT
-- Link: https://www.theregister.com/on-prem/2026/12/16/democrats-want-ai-datacenters-to-pay-for-their-power-habit/5317077
+- Published: Thu, 17 Dec 2026 20:44:33 GMT
+- Link: https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html
 
-Senators Elizabeth Warren and Lisa Blunt Rochester and Representative Brad Schneider introduced the Tax AI Data Centers Act on 15 December. As [The Register summarises the bill](https://www.theregister.com/on-prem/2026/12/16/democrats-want-ai-datacenters-to-pay-for-their-power-habit/5317077), it wou
+Chicago Fed president Austan Goolsbee said on Thursday 17 December that inflation pressure from AI is becoming embedded in the US economy, [CNBC reported](https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html). He said that while price rises from energy and tariffs are beginning to wane, th
 
-## 5. [Signal] Speaker-designate Jeffries sets out AI priorities; Landsman introduces FAIR Act
+## 5. [Signal] Anthropic publishes Claude Conjectures and offers up to US$100m in grants
 
-- Published: Wed, 16 Dec 2026 20:26:47 GMT
-- Link: https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html
+- Published: Thu, 17 Dec 2026 20:44:33 GMT
+- Link: https://www.anthropic.com/conjectures
 
-Incoming House Speaker Hakeem Jeffries on Wednesday released an "AI Bill of Rights", a framework setting out what a Democratic majority will prioritise on AI in the next Congress, [CNBC reported](https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html). Drawn up by the House Democrati
+Anthropic has published [Claude Conjectures](https://www.anthropic.com/conjectures), a curated catalog of several hundred candidate biological discoveries, and a grant programme of up to US$100m for scientists who want to test them. The company says its molecular biology team spent two months workin
 
-## 6. [Signal] Grenfell's Stripe read: weighted peer-group measure shrinking since October
+## 6. [Signal] Mistral and Nvidia preview Mistral 5 Flash, a 422B open-weight MoE model
 
-- Published: Wed, 16 Dec 2026 20:26:47 GMT
-- Link: https://mackgrenfell.com/writing/saas-growth-2026
+- Published: Thu, 17 Dec 2026 20:44:33 GMT
+- Link: https://docs.mistral.ai/models/mistral-5-flash
 
-Mack Grenfell, who tracks Stripe's subscription benchmarking data across about 182,000 businesses, argues that the [SaaS revenue downturn started in October](https://mackgrenfell.com/writing/saas-growth-2026). In his update of 15 December, with Stripe's figures to mid-December, the median company ac
+Mistral has released previews of two Mistral 5 models developed with Nvidia. According to [Mistral's documentation](https://docs.mistral.ai/models/mistral-5-flash), Mistral 5 Flash is an open-weight 422B-parameter mixture-of-experts model with 24B active parameters, jointly pretrained with Nvidia th
 
-## 7. [Signal] OpenAI test suggests AI may make 'too difficult' bugs exploitable
+## 7. [Signal] JPMorgan rolls out more than 25 AI agents to nearly 11,000 wealth advisers
 
-- Published: Wed, 16 Dec 2026 20:26:47 GMT
-- Link: https://openai.com/index/dynamic-weird-machine-programming/
+- Published: Thu, 17 Dec 2026 20:44:33 GMT
+- Link: https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html
 
-OpenAI has published research arguing that some vulnerabilities security teams considered too difficult to exploit "may now be reliably exploitable with AI", and that defenders should revisit how they assess exploitability and prioritise fixes. It calls the technique [dynamic weird machine programmi
+JPMorgan is rolling out more than 25 specialised AI agents to its wealth management advisers, [CNBC reported](https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html) on 17 December. The bank has 10,893 advisers across its private bank and in-branch wealth business, which together
 
-## 8. [Signal] Google limits its Gemini Titanium cyber model to vetted defenders
+## 8. [Signal] OpenAI advertises a retail investor relations role ahead of an expected IPO
 
-- Published: Wed, 16 Dec 2026 20:26:47 GMT
-- Link: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/
+- Published: Thu, 17 Dec 2026 20:44:33 GMT
+- Link: https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html
 
-Google on 16 December introduced [Gemini Titanium, a cybersecurity model](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/) available only to approved partners through a new Fairwind Beacon tier. Access is reserved for vetted critical-in
+OpenAI is hiring for an investor relations role dedicated to retail investors, [CNBC reported](https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html) on 17 December, citing a job posting. The hire will report to OpenAI's head of investor relations and "shape how retail invest
