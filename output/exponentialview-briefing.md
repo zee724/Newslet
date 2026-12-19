@@ -1,6 +1,6 @@
 # Exponential View Daily Briefing
 
-- Generated at: 2026-12-18 05:20 UTC
+- Generated at: 2026-12-19 05:09 UTC
 - Feed: https://www.exponentialview.co/feed
 - Items: 8
 
