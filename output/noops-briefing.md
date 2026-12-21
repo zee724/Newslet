@@ -1,61 +1,61 @@
 # NOOPS Daily Briefing
 
-- Generated at: 2026-12-20 04:57 UTC
+- Generated at: 2026-12-21 05:38 UTC
 - Feed: https://noops.au/rss
 - Items: 8
 
-## 1. [Signal] NYT: New York AG examines what Nvidia's board knew; Lutnick faces Senate
+## 1. [Signal] Micron's revenue more than quadruples; it says next year's HBM is sold out
 
-- Published: Thu, 17 Dec 2026 20:44:33 GMT
-- Link: https://www.nytimes.com/2026/12/16/nyregion/nvidia-investigation-jensen-huang-ai-attorney-general.html
+- Published: Sun, 20 Dec 2026 21:48:00 GMT
+- Link: https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html
 
-Letitia James, New York's attorney general, has opened an investigation into Nvidia, [The New York Times reported](https://www.nytimes.com/2026/12/16/nyregion/nvidia-investigation-jensen-huang-ai-attorney-general.html) on 16 December, citing three people familiar with it who asked not to be named. A
+Micron reported fiscal first-quarter revenue of US$63.61bn on 17 December (US time), against US$62.12bn expected by analysts polled by LSEG and up from US$13.64bn a year earlier, [CNBC reported](https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html). Adjusted earnings per share were
 
-## 2. [Signal] Four states sue nine AI labs; Trump says Amazon and Microsoft will sign AI pact
+## 2. [Signal] Anthropic says its next Opus will block LLM pretraining research
 
-- Published: Thu, 17 Dec 2026 20:44:33 GMT
-- Link: https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic
+- Published: Sun, 20 Dec 2026 21:48:00 GMT
+- Link: https://www.anthropic.com/news/expanding-safeguards-ai-research
 
-A bipartisan group of attorneys general from Rhode Island, Kentucky, New Mexico and New Hampshire sued nine AI developers in federal court on Wednesday 16 December, [NPR reported](https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic). The defendants are Anthropic, G
+Anthropic will block the use of Claude for research on large language model pretraining starting with its next Opus model, co-founder and Responsible Scaling Officer Sam McCandlish wrote in [a post dated 18 December](https://www.anthropic.com/news/expanding-safeguards-ai-research). The blocks cover
 
-## 3. [Signal] AP: PJM says it may have to cut power to data centres next summer
+## 3. [Signal] Nvidia asks neoclouds to report suspected export breaches; Commerce lists 47
 
-- Published: Thu, 17 Dec 2026 20:44:33 GMT
-- Link: https://apnews.com/article/pjm-states-data-centers-power-electricity-transmission-outages-e7c300d2645e4e9cbeaa42231fc68a00
+- Published: Sun, 20 Dec 2026 21:48:00 GMT
+- Link: https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html
 
-PJM Interconnection, the largest electric grid operator in the US, said on Wednesday 16 December that it may have to cut power to data centres to avoid imposing rolling outages across the Washington, DC metropolitan area during the hottest days next summer, [the Associated Press reported](https://ap
+Nvidia is asking AI cloud providers to report known or suspected violations of US export controls directly to the chipmaker, [CNBC reported on 18 December](https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html), citing compliance documents it had seen. The documents also ask these neocloud
 
-## 4. [Signal] Goolsbee says AI build-out inflation is 'jumping out of its lane'
+## 4. [Signal] NYT: Nvidia told Congress it had no obvious successor when it recalled Huang
 
-- Published: Thu, 17 Dec 2026 20:44:33 GMT
-- Link: https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html
+- Published: Sun, 20 Dec 2026 21:48:00 GMT
+- Link: https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html
 
-Chicago Fed president Austan Goolsbee said on Thursday 17 December that inflation pressure from AI is becoming embedded in the US economy, [CNBC reported](https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html). He said that while price rises from energy and tariffs are beginning to wane, th
+Nvidia told Congress this week that its board reinstated Jensen Huang as chief executive because there was no obvious replacement and directors worried about the company's future without him, [The New York Times reported on 18 December](https://www.nytimes.com/2026/12/18/technology/nvidia-board-cong
 
-## 5. [Signal] Anthropic publishes Claude Conjectures and offers up to US$100m in grants
+## 5. [Signal] Anthropic closes above US$2trn ahead of its Nasdaq-100 entry
 
-- Published: Thu, 17 Dec 2026 20:44:33 GMT
-- Link: https://www.anthropic.com/conjectures
+- Published: Sun, 20 Dec 2026 21:48:00 GMT
+- Link: https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html
 
-Anthropic has published [Claude Conjectures](https://www.anthropic.com/conjectures), a curated catalog of several hundred candidate biological discoveries, and a grant programme of up to US$100m for scientists who want to test them. The company says its molecular biology team spent two months workin
+Anthropic closed up 12% on Friday 18 December (US time), lifting its market capitalisation above US$2trn for the first time, [CNBC reported](https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html). It debuted at a US$1.8trn market cap after its November IPO, per CNBC. Our board shows AN
 
-## 6. [Signal] Mistral and Nvidia preview Mistral 5 Flash, a 422B open-weight MoE model
+## 6. [Signal] NYT casts CoreWeave as the test case for AI debt as it leaves the Nasdaq-100
 
-- Published: Thu, 17 Dec 2026 20:44:33 GMT
-- Link: https://docs.mistral.ai/models/mistral-5-flash
+- Published: Sun, 20 Dec 2026 21:48:00 GMT
+- Link: https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html
 
-Mistral has released previews of two Mistral 5 models developed with Nvidia. According to [Mistral's documentation](https://docs.mistral.ai/models/mistral-5-flash), Mistral 5 Flash is an open-weight 422B-parameter mixture-of-experts model with 24B active parameters, jointly pretrained with Nvidia th
+The New York Times on 18 December profiled CoreWeave as "Exhibit A" for the excess and financial exuberance around AI infrastructure, in [a report on its debt](https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html). We could not retrieve the article (it returned 403), so this rests on p
 
-## 7. [Signal] JPMorgan rolls out more than 25 AI agents to nearly 11,000 wealth advisers
+## 7. [Signal] AA scores Gemini Helium level with Opus 5.5 at about a third of the cost
 
-- Published: Thu, 17 Dec 2026 20:44:33 GMT
-- Link: https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html
+- Published: Sun, 20 Dec 2026 21:48:00 GMT
+- Link: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/
 
-JPMorgan is rolling out more than 25 specialised AI agents to its wealth management advisers, [CNBC reported](https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html) on 17 December. The bank has 10,893 advisers across its private bank and in-branch wealth business, which together
+Google released Gemini Helium on 18 December (US time) as its fast, high-volume model, [announcing it on its blog](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/). Google says that at its default thinking setting Helium matches Gemini 4 Hydrogen's
 
-## 8. [Signal] OpenAI advertises a retail investor relations role ahead of an expected IPO
+## 8. [Signal] Meta's 30B Muse Glimmer 1.5 leads AA's sub-40B open models by seven points
 
-- Published: Thu, 17 Dec 2026 20:44:33 GMT
-- Link: https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html
+- Published: Sun, 20 Dec 2026 21:48:00 GMT
+- Link: https://artificialanalysis.ai/articles/meta-muse-glimmer-1-5
 
-OpenAI is hiring for an investor relations role dedicated to retail investors, [CNBC reported](https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html) on 17 December, citing a job posting. The hire will report to OpenAI's head of investor relations and "shape how retail invest
+Meta released Muse Glimmer 1.5 on 18 December, a 30-billion-parameter dense open-weights model under the Apache 2.0 licence. In [Artificial Analysis's write-up](https://artificialanalysis.ai/articles/meta-muse-glimmer-1-5) it scores 31 on the Intelligence Index v5.1, seven points ahead of the next o
