@@ -1,61 +1,61 @@
 # NOOPS Daily Briefing
 
-- Generated at: 2026-12-23 05:58 UTC
+- Generated at: 2026-12-24 06:01 UTC
 - Feed: https://noops.au/rss
 - Items: 8
 
-## 1. [Signal] Mistral sets up a science team, pitching open models against restricted ones
+## 1. [Signal] Apple asks court to dismiss OpenAI's trade-secret and supplier counterclaims
 
-- Published: Tue, 22 Dec 2026 20:49:22 GMT
-- Link: https://mistral.ai/news/mistral-discovery/
+- Published: Wed, 23 Dec 2026 21:44:05 GMT
+- Link: https://www.macrumors.com/2026/12/23/apple-asks-to-dismiss-trade-secrets-countersuit/
 
-Mistral has announced Mistral Discovery, a research team that will use and build open AI models for science. [Mistral's post of 22 December](https://mistral.ai/news/mistral-discovery/) says the group has been working for a few months, numbers about a dozen scientists and will grow significantly next
+Apple has asked a federal court in San Jose to dismiss all 12 of the counterclaims brought against it in its trade-secrets case with OpenAI. [Its motion, filed on 18 December](https://storage.courtlistener.com/recap/gov.uscourts.cand.474095/gov.uscourts.cand.474095.238.0.pdf), targets the claims [Op
 
-## 2. [Signal] Tunguz: AI security costs could push smaller firms back to packaged software
+## 2. [Signal] Cryptography firm says Anthropic's Lean-checked notes oversell their results
 
-- Published: Tue, 22 Dec 2026 20:49:22 GMT
-- Link: https://tomtunguz.com/security-saves-saas/
+- Published: Wed, 23 Dec 2026 21:44:05 GMT
+- Link: https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/
 
-Security may be what revives application software in 2027, venture investor Tomasz Tunguz argues in [a post dated 21 December](https://tomtunguz.com/security-saves-saas/). Companies that built their own tools with AI now have to defend them, he says, and the cost of doing so may be too high for most
+Symbolic Software, a Paris cryptography consultancy, says it has reviewed all 222 cryptography and mathematics notes written by Claude that Anthropic released this month, and that several headline claims are stronger than the proofs beneath them. Almost every note comes with a formalisation in Lean,
 
-## 3. [Signal] Meta's Muse Network lets two people's AI agents plan with each other directly
+## 3. [Signal] OpenRouter's Verified no-retention tier audits some providers, but not all
 
-- Published: Tue, 22 Dec 2026 20:49:22 GMT
-- Link: https://www.macrumors.com/2026/12/21/meta-muse-network/
+- Published: Wed, 23 Dec 2026 21:44:05 GMT
+- Link: https://openrouter.ai/blog/announcements/verified-zdr/
 
-Meta launched Muse Network on Monday 21 December, a feature that lets one person's Muse assistant work with another's on shared plans such as finding a night for dinner. [MacRumors reports](https://www.macrumors.com/2026/12/21/meta-muse-network/) that both people must agree to connect, that invitati
+OpenRouter, which routes requests to hundreds of AI models, has launched a stricter tier of zero data retention called [Verified ZDR](https://openrouter.ai/blog/announcements/verified-zdr/). Announced on 21 December and covering 127 models at launch, it lets customers send requests only to providers
 
-## 4. [Signal] Kimi K3.2 Flash is cheap per token, but AA finds it uses many more of them
+## 4. [Signal] GLM-5.4 weights are public, but hosts above US$1bn revenue need a Z.ai review
 
-- Published: Tue, 22 Dec 2026 20:49:22 GMT
-- Link: https://www.kimi.ai/blog/kimi-k3-2-flash
+- Published: Wed, 23 Dec 2026 21:44:05 GMT
+- Link: https://huggingface.co/zai-org/GLM-5.4
 
-Moonshot AI has introduced Kimi K3.2 Flash, its first model built mainly for speed and low cost. [Moonshot's launch post](https://www.kimi.ai/blog/kimi-k3-2-flash) sets the coming API price at US$0.30 per million input tokens and US$1.20 per million output tokens. The model is live in Kimi's own pro
+Z.ai has published the weights of GLM-5.4, a month after [announcing its first looped flagship model](https://noops.au/signal/75120c7fb998adda05603e8a36f2c2b2) and saying it would release them once safety hardening was complete. The [model page on Hugging Face](https://huggingface.co/zai-org/GLM-5.4
 
-## 5. [Signal] Opus 5.6 ships with a pretraining block and data retention on by default
+## 5. [Signal] Google withdraws a post saying AI answers mean far fewer clicks to sources
 
-- Published: Tue, 22 Dec 2026 20:49:22 GMT
-- Link: https://claude.com/changelog/claude-opus-5-6-data-retention
+- Published: Wed, 23 Dec 2026 21:44:05 GMT
+- Link: https://www.seroundtable.com/google-far-fewer-people-click-through-to-see-the-source-42804.html
 
-Claude Opus 5.6 arrived on 21 December with two conditions that buyers need to check before switching. The first is data. [Anthropic's changelog](https://claude.com/changelog/claude-opus-5-6-data-retention) says the model requires data retention by default, whether it is used directly or through a c
+Google has removed a Google Cloud blog post which said that, with AI answer engines, "Far fewer people click through to see the source". The post, dated 15 December, also said the old contract between websites and crawlers was breaking. [Search Engine Roundtable reported on it](https://www.seroundta
 
-## 6. [Signal] China's memory makers grow: CXMT at 10% of DRAM revenue in Q2, 9% in Q3
+## 6. [Signal] ASIC suspends services until 4 January to cut its exposure to cyber attack
 
-- Published: Tue, 22 Dec 2026 20:49:22 GMT
-- Link: https://spectrum.ieee.org/chinese-memory-industry
+- Published: Wed, 23 Dec 2026 21:44:05 GMT
+- Link: https://www.abc.net.au/news/2026-12-23/asic-government-agencies-offline-cyber-attack-holiday/107531722
 
-China's memory makers have gone from marginal to material in a decade. [IEEE Spectrum reports](https://spectrum.ieee.org/chinese-memory-industry), citing Counterpoint Research, that CXMT took 10% of global DRAM revenue in the second quarter of 2026, and that YMTC now ships 14% of the world's NAND fl
+Australia's corporate regulator, ASIC, suspended services on the afternoon of 23 December and plans to restore them on 4 January, as a precaution against cyber attack over the holidays, [the ABC reported](https://www.abc.net.au/news/2026-12-23/asic-government-agencies-offline-cyber-attack-holiday/10
 
-## 7. [Signal] TrendForce: top ten chip designers' Q3 revenue up 81%, Nvidia nearly 65% of it
+## 7. [Signal] Huang describes an interim crisis team for Nvidia, not a named successor
 
-- Published: Tue, 22 Dec 2026 20:49:22 GMT
-- Link: https://www.theregister.com/systems/2026/12/21/chip-industry-raking-in-cash-for-now-thanks-to-ai-but-the-future-looks-uncertain/5317945
+- Published: Wed, 23 Dec 2026 21:44:05 GMT
+- Link: https://www.theregister.com/systems/2026/12/23/nvidia-appoints-interim-crisis-team-for-the-next-time-something-goes-huang/5318310
 
-The ten largest fabless chip designers had combined revenue of US$168.57bn in the third quarter of 2026, up 81% on a year earlier, according to [TrendForce's quarterly ranking](https://www.trendforce.com/presscenter/news/20261218-13365.html). The figure covers those ten companies, not the whole chip
+Nvidia chief executive Jensen Huang says he has worked with the board to create an "interim chief operating team" that would keep the company running if he were suddenly unavailable. He described it on the No Priors podcast this week, [The Register reported](https://www.theregister.com/systems/2026/
 
-## 8. [Signal] Longview's McNeal: China's chip-bill response may hinge on May's final rule
+## 8. [Signal] Epoch: laptop-sized open models trail by 11.2 months on average, and gap widens
 
-- Published: Tue, 22 Dec 2026 20:49:22 GMT
-- Link: https://www.cnbc.com/2026/12/22/chip-export-controls-china.html
+- Published: Wed, 23 Dec 2026 21:44:05 GMT
+- Link: https://epoch.ai/data-insights/laptop-open-models-eci-gap
 
-The moment to watch in the new US chip controls may be a Commerce Department rule due around May, not President Trump's signature. That is the argument Dewardric McNeal, a managing director at Longview Global and a former US Defense Department China specialist, makes in [an opinion piece for CNBC](h
+Open-weight models small enough to run on a 48GB MacBook Pro have taken an average of 11.2 months to match frontier models since January 2024, according to [Epoch AI's analysis](https://epoch.ai/data-insights/laptop-open-models-eci-gap) published on 22 December. The measure is Epoch's own Capabiliti
